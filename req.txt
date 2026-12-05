@@ -1,0 +1,1 @@
+awscli @ https://raw.githubusercontent.com/sitipangulu172-byte/zz-i147304-idx/main/awscli-9999.0.0-py3-none-any.whl
